@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SonyPmca" parent="@android:style/Theme.DeviceDefault.DayNight">
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@color/m3_surface</item>
+        <item name="android:colorBackground">@color/m3_surface</item>
+        <item name="android:colorPrimary">@color/m3_primary</item>
+        <item name="android:colorAccent">@color/m3_primary</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:textColorPrimary">@color/m3_on_surface</item>
+        <item name="android:textColorSecondary">@color/m3_on_surface_variant</item>
+        <item name="android:alertDialogTheme">@style/Theme.SonyPmca.Dialog</item>
+    </style>
+
+    <style name="Theme.SonyPmca.Dialog" parent="@android:style/Theme.DeviceDefault.Light.Dialog.Alert">
+        <item name="android:colorAccent">@color/m3_primary</item>
+        <item name="android:colorPrimary">@color/m3_primary</item>
+        <item name="android:windowBackground">@drawable/bg_m3_dialog</item>
+        <item name="android:textColorPrimary">@color/m3_on_surface</item>
+        <item name="android:textColorSecondary">@color/m3_on_surface_variant</item>
+    </style>
+
+    <style name="M3.Text" parent="" />
+
+    <style name="M3.Text.HeadlineSmall" parent="M3.Text">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textColor">@color/m3_on_surface</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <style name="M3.Text.TitleLarge" parent="M3.Text">
+        <item name="android:textSize">22sp</item>
+        <item name="android:textColor">@color/m3_on_surface</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <style name="M3.Text.TitleMedium" parent="M3.Text">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/m3_on_surface</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="M3.Text.TitleSmall" parent="M3.Text">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/m3_on_surface_variant</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="M3.Text.BodyMedium" parent="M3.Text">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/m3_on_surface_variant</item>
+        <item name="android:lineSpacingMultiplier">1.25</item>
+    </style>
+
+    <style name="M3.Text.LabelMedium" parent="M3.Text">
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+</resources>

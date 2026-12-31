@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sony PMCA</string>
+    <string name="tab_camera">Camera</string>
+    <string name="tab_apps">Apps</string>
+    <string name="tab_tweaks">Tweaks</string>
+    <string name="tab_tools">Tools</string>
+    <string name="usb_none">No USB camera</string>
+    <string name="usb_permission_needed">Allow USB access</string>
+    <string name="compatibility_url">https://openmemories.readthedocs.io/devices.html</string>
+    <string name="applist_url">https://github.com/ma1co/OpenMemories-AppList</string>
+</resources>
