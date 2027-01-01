@@ -4,9 +4,9 @@ A standalone Android app that brings **Sony-PMCA-RE** to your phone over **USB O
 
 ## Built APK
 
-- Output: `android/build/SonyPMCA.apk`
+- Output: `build/SonyPMCA.apk`
 - Package: `org.openmemories.pmca` (`minSdk 26`, `targetSdk 35`)
-- Signed with APK Signature Scheme v2 & v3 (debug key generated at `android/debug.keystore`)
+- Signed with APK Signature Scheme v2 & v3 (debug key generated at `debug.keystore`)
 
 ## Features
 
@@ -27,7 +27,7 @@ A standalone Android app that brings **Sony-PMCA-RE** to your phone over **USB O
 ## Build from CLI
 
 ```bash
-./android/build-apk.sh
+./build-apk.sh
 ```
 
 Requires Android SDK (`platforms/android-35` and `build-tools/35.0.0`) and JDK 11+.
